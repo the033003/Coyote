@@ -1,5 +1,7 @@
 # Coyote
 
+Made with Grok
+
 A lightweight remote administration tool for systems you own or have explicit permission to manage.
 
 Built as a personal systems / cybersecurity learning project. Multi-host control, interactive shell, file transfer, and optional persistence — all over a simple authenticated reverse connection.
@@ -50,7 +52,8 @@ python3 coyoteag.py
 - coyote> use 1
 - coyote[hostname]> system
 - coyote[hostname]> shell
-- username[cwd]> download /etc/os-release
+- username[cwd]> whoami
+- coyote[hostname]> download /etc/os-release
 - coyote[hostname]> upload ./notes.txt /tmp/notes.txt
 
 ---
